@@ -1,3 +1,6 @@
+> **Status: Consolidated into `avd-ops/avd-landing-zone` (`planes/intune/`)**
+> This standalone repository has been folded into [`avd-ops/avd-landing-zone/planes/intune`](https://github.com/avd-ops/avd-landing-zone/tree/master/planes/intune) per [avd-ops decision 0034](https://avd-ops.dev/docs/decisions/0034-consolidate-control-planes-and-park-layers.html) and is pending archival. Please open issues and pull requests in [avd-ops/avd-landing-zone](https://github.com/avd-ops/avd-landing-zone).
+
 # avd-intune
 
 Part of [avd-ops](https://avd-ops.dev/), the open toolkit for Azure Virtual Desktop.
